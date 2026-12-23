@@ -1,0 +1,151 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://page-z59ote-6obj8c54.agent.mira.tg/
+Subject: =?utf-8?Q?Maldolge=20Bot=20=E2=80=94=20=D0=97=D0=B0=D1=89=D0=B8=D1=82=D0?=
+ =?utf-8?Q?=BD=D0=B8=D0=BA=20&=20=D0=90=D0=B3=D1=80=D0=B5=D1=81=D1=81=D0?=
+ =?utf-8?Q?=BE=D1=80?=
+Date: Tue, 27 Oct 2026 20:55:02 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--5WomaLle0FZr0PlLGpqWM3McE5d6TfnOAxESUl8x7j----"
+
+
+------MultipartBoundary--5WomaLle0FZr0PlLGpqWM3McE5d6TfnOAxESUl8x7j----
+Content-Type: text/html
+Content-ID: <frame-5D399F9A78831F6A7C3C3FF0F59F1EF7@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://page-z59ote-6obj8c54.agent.mira.tg/
+
+<!DOCTYPE html><html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-9e34a146-897f-4dbb-b9e0-99a4059330c7@mhtml.blink" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maldolge Bot — Защитник &amp; Агрессор</title>
+    
+</head>
+<body>
+    <div class="container">
+        <h1>🛡️ MALDOLGE BOT ⚔️</h1>
+
+        <div class="mode-selector">
+            <button class="mode-btn">ЗАЩИТНИК</button>
+            <button class="mode-btn aggressor active">АГРЕССОР</button>
+        </div>
+
+        <div class="panel aggressor">
+            <h2>Состояние ядра</h2>
+            <div class="state-grid">
+                <div class="state-item">
+                    <div class="state-label">ТАКТ</div>
+                    <div class="state-value" id="tick">0</div>
+                </div>
+                <div class="state-item">
+                    <div class="state-label">СЛОЙ</div>
+                    <div class="state-value" id="layer">1</div>
+                </div>
+                <div class="state-item">
+                    <div class="state-label">АДРЕС</div>
+                    <div class="state-value" id="address">0</div>
+                </div>
+                <div class="state-item">
+                    <div class="state-label">ЗНАЧЕНИЕ</div>
+                    <div class="state-value" id="value">100</div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="ctrl-btn">СЛЕДУЮЩИЙ ТАКТ</button>
+                <button class="ctrl-btn">АВТО-ТАКТЫ</button>
+                <button class="ctrl-btn danger">СБРОС ЯДРА</button>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h2>Тестовые данные</h2>
+            <div class="payload-display" id="original-payload"><strong>ОРИГИНАЛ:</strong><br>transaction_id: TXN-2026-001<br>url: https://suspicious-site.com/phishing<br>recipient_address: 0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb<br>secret_code: MALDOGLE-ALPHA-777<br>amount: 50000<br>text: Перевод на подозрительный счёт</div>
+            <div class="controls">
+                <button class="ctrl-btn">ЗАШИФРОВАТЬ</button>
+                <button class="ctrl-btn">ПОПЫТКА РАСШИФРОВКИ</button>
+            </div>
+            <div class="payload-display" id="encrypted-payload"><strong>ЗАШИФРОВАНО:</strong><br>transaction_id: TXN-2026-001<br>url: [ENCRYPTED]<br><span class="encrypted">_url_encrypted: 3b2b3fc4aa1b1cf4fb8f6b2d44f34d610303f87c09cff6a7d2...</span><br>recipient_address: [ENCRYPTED]<br><span class="encrypted">_recipient_address_encrypted: 63277c80eb4500eecb992e6b1ea4673e4343e736528ef2bad3...</span><br>secret_code: [ENCRYPTED]<br><span class="encrypted">_secret_code_encrypted: 1e1e07f096667f9ea5bb540d65d109394147...</span><br>amount: 50000<br>text: [ENCRYPTED]<br><span class="encrypted">_text_encrypted: 83c09b0108a1e36e5848c8e3fd2404decba0652fb004433761...</span><br></div>
+            <div class="payload-display" id="decrypted-payload"><strong>РЕЗУЛЬТАТ РАСШИФРОВКИ:</strong><br><span class="decrypted">url: https://suspicious-site.com/phishing</span><br><span class="decrypted">recipient_address: 0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb</span><br><span class="decrypted">secret_code: MALDOGLE-ALPHA-777</span><br><span class="decrypted">text: Перевод на подозрительный счёт</span><br></div>
+        </div>
+
+        <div class="panel">
+            <h2>Журнал событий</h2>
+            <div class="log" id="log"><div class="log-entry info">[23:54:46] Ядро сброшено</div><div class="log-entry attack">[23:54:46] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry defense">[23:54:45] Данные зашифрованы на такте 2</div><div class="log-entry attack">[23:54:44] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:41] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry info">[23:54:40] Такт 2: состояние (1, 6, 101)</div><div class="log-entry attack">[23:54:39] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:39] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:39] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:38] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:38] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry info">[23:54:36] Такт 1: состояние (1, 3, 87)</div><div class="log-entry attack">[23:54:36] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:35] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:35] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:35] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:34] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:34] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:34] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:33] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:33] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:33] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:31] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry info">[23:54:31] Ядро сброшено</div><div class="log-entry attack">[23:54:30] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:28] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:28] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:28] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:27] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry attack">[23:54:27] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry info">[23:54:23] Такт 20: состояние (3, 60, 92)</div><div class="log-entry info">[23:54:23] Такт 19: состояние (3, 57, 88)</div><div class="log-entry info">[23:54:22] Такт 18: состояние (3, 54, 94)</div><div class="log-entry info">[23:54:22] Такт 17: состояние (3, 51, 83)</div><div class="log-entry info">[23:54:22] Такт 16: состояние (3, 48, 98)</div><div class="log-entry info">[23:54:21] Такт 15: состояние (2, 45, 111)</div><div class="log-entry info">[23:54:21] Такт 14: состояние (2, 42, 83)</div><div class="log-entry info">[23:54:21] Такт 13: состояние (2, 39, 108)</div><div class="log-entry info">[23:54:21] Такт 12: состояние (2, 36, 82)</div><div class="log-entry info">[23:54:20] Такт 11: состояние (2, 33, 89)</div><div class="log-entry info">[23:54:20] Такт 10: состояние (2, 30, 104)</div><div class="log-entry info">[23:54:20] Такт 9: состояние (2, 27, 110)</div><div class="log-entry info">[23:54:20] Такт 8: состояние (2, 24, 92)</div><div class="log-entry info">[23:54:19] Такт 7: состояние (1, 21, 119)</div><div class="log-entry info">[23:54:19] Такт 6: состояние (1, 18, 118)</div><div class="log-entry attack">[23:54:19] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry info">[23:54:19] Такт 5: состояние (1, 15, 118)</div><div class="log-entry info">[23:54:19] Такт 4: состояние (1, 12, 101)</div><div class="log-entry info">[23:54:18] Такт 3: состояние (1, 9, 118)</div><div class="log-entry info">[23:54:18] Такт 2: состояние (1, 6, 104)</div><div class="log-entry attack">[23:54:18] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry info">[23:54:17] Такт 1: состояние (1, 3, 101)</div><div class="log-entry info">[23:54:16] Ядро сброшено</div><div class="log-entry attack">[23:54:15] АГРЕССОР: попытка расшифровки текущим ключом</div><div class="log-entry defense">[23:54:14] Данные зашифрованы на такте 0</div><div class="log-entry defense">[23:54:13] Данные зашифрованы на такте 0</div><div class="log-entry info">[23:54:11] Ядро сброшено</div><div class="log-entry attack">[23:54:09] Режим: АГРЕССОР — попытка взлома</div><div class="log-entry info">[23:54:01] Система инициализирована</div></div>
+            <div class="controls">
+                <button class="ctrl-btn danger">ОЧИСТИТЬ</button>
+            </div>
+        </div>
+    </div>
+
+    
+
+</body></html>
+------MultipartBoundary--5WomaLle0FZr0PlLGpqWM3McE5d6TfnOAxESUl8x7j----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-9e34a146-897f-4dbb-b9e0-99a4059330c7@mhtml.blink
+
+@charset "utf-8";
+
+* { margin: 0px; padding: 0px; box-sizing: border-box; }
+
+body { font-family: "Courier New", monospace; background: rgb(10, 10, 10); color: rgb(0, 255, 0); padding: 20px; line-height: 1.6; }
+
+.container { max-width: 1200px; margin: 0px auto; }
+
+h1 { text-align: center; color: rgb(0, 255, 0); text-shadow: rgb(0, 255, 0) 0px 0px 10px; margin-bottom: 30px; }
+
+.mode-selector { display: flex; gap: 20px; justify-content: center; margin-bottom: 30px; }
+
+.mode-btn { padding: 15px 30px; border: 2px solid rgb(0, 255, 0); background: transparent; color: rgb(0, 255, 0); cursor: pointer; font-family: inherit; font-size: 16px; transition: 0.3s; }
+
+.mode-btn:hover { background: rgb(0, 255, 0); color: rgb(10, 10, 10); }
+
+.mode-btn.active { background: rgb(0, 255, 0); color: rgb(10, 10, 10); }
+
+.mode-btn.aggressor { border-color: rgb(255, 0, 0); color: rgb(255, 0, 0); }
+
+.mode-btn.aggressor:hover, .mode-btn.aggressor.active { background: rgb(255, 0, 0); color: rgb(10, 10, 10); }
+
+.panel { border: 1px solid rgb(0, 255, 0); padding: 20px; margin-bottom: 20px; background: rgba(0, 255, 0, 0.05); }
+
+.panel.aggressor { border-color: rgb(255, 0, 0); background: rgba(255, 0, 0, 0.05); }
+
+.state-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-bottom: 20px; }
+
+.state-item { padding: 10px; border: 1px solid rgb(0, 255, 0); background: rgba(0, 0, 0, 0.5); }
+
+.state-label { font-size: 12px; color: rgb(136, 136, 136); }
+
+.state-value { font-size: 20px; font-weight: bold; }
+
+.log { background: rgb(0, 0, 0); border: 1px solid rgb(0, 255, 0); padding: 15px; max-height: 400px; overflow-y: auto; font-size: 13px; }
+
+.log-entry { margin-bottom: 5px; }
+
+.log-entry.attack { color: rgb(255, 0, 0); }
+
+.log-entry.defense { color: rgb(0, 255, 0); }
+
+.log-entry.info { color: rgb(255, 255, 0); }
+
+.controls { display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; }
+
+.ctrl-btn { padding: 10px 20px; border: 1px solid rgb(0, 255, 0); background: transparent; color: rgb(0, 255, 0); cursor: pointer; font-family: inherit; }
+
+.ctrl-btn:hover { background: rgb(0, 255, 0); color: rgb(10, 10, 10); }
+
+.ctrl-btn.danger { border-color: rgb(255, 0, 0); color: rgb(255, 0, 0); }
+
+.ctrl-btn.danger:hover { background: rgb(255, 0, 0); color: rgb(10, 10, 10); }
+
+.payload-display { background: rgb(0, 0, 0); border: 1px solid rgb(0, 255, 0); padding: 15px; margin: 10px 0px; font-size: 12px; word-break: break-all; }
+
+.encrypted { color: rgb(255, 0, 255); }
+
+.decrypted { color: rgb(0, 255, 0); }
+
+.failed { color: rgb(255, 0, 0); }
+------MultipartBoundary--5WomaLle0FZr0PlLGpqWM3McE5d6TfnOAxESUl8x7j------
