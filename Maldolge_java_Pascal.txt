@@ -22,7 +22,14 @@ Content-Location: https://page-z59ote-6obj8c54.agent.mira.tg/
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ম্যালডলজ বট — Защитник এবং অ্যাগ্রেসসোর</title>
-    
+    let source_code = "fn test() {}";
+let mut tree = parser.parse(source_code, None).unwrap();
+let root_node = tree.root_node();
+
+assert_eq!(root_node.kind(), "source_file");
+assert_eq!(root_node.start_position().column, 0);
+assert_eq!(root_node.end_position().column, 12);
+
 <link type="text/css" rel="stylesheet" charset="UTF-8" href="https://www.gstatic.com/_/translate_http/_/ss/k=translate_http.tr.zZZZhVqDDCw.L.W.O/am=AADA/d=0/rs=AN8SPfqr7eOYsG8ngHYsF_DtyJ1UBn3taQ/m=el_main_css"></head>
 <body>
     <div class="container">
